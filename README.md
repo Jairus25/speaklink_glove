@@ -6,7 +6,7 @@ SpeakLink Glove is an advanced assistive communication solution that bridges the
 ## 🚀 Key Features
 
 - **Real-Time Translation**: Instant conversion of gestures into spoken language with `< 1.5s` response time.
-- **Multi-Language Support**: Translate to English, Tamil, Hindi, Malayalam, and more.
+- **Multi-Language Support**: Translate to English, Tamil, Hindi, Malayalam, and more
 - **Advanced AI Pipeline**:
   - **Gesture Recognition**: Captures 9-DOF sensor data (accelerometer, gyroscope, magnetometer).
   - **ML Classification**: Uses **Linear SVM** for high-accuracy gesture classification.
